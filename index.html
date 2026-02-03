@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mes recettes</title>
+</head>
+
+<body>
+    <h1>Mes recettes</h1>
+    <h2>Ajouter une recette</h2>
+    <form action="" id="createForm">
+        <label for="title">Titre</label>
+        <input type="text" name="title" id="title">
+        <div id="ingredientsList">
+            <label for="ingredients">Ingrédients</label>
+            <button type="button" id="addIngredient">+</button>
+            <input type="text" name="ingredients" id="ingredients">
+        </div>
+        <div id="instructionsList">
+            <label for="instructions">Instructions</label>
+            <button type="button" id="addInstruction">+</button>
+            <input type="text" name="instructions" id="instructions">
+        </div>
+        <label for="preparationTime">Temps de préparation (en minutes)</label>
+        <input type="number" name="preparationTime" id="preparationTime">
+        <label for="cookingTime">Temps de cuisson (en minutes)</label>
+        <input type="number" name="cookingTime" id="cookingTime">
+        <label for="level">Difficulté</label>
+        <select name="level" id="level">
+            <option value="">-- Choisir un niveau de difficulté --</option>
+            <option value="easy">Facile</option>
+            <option value="medium">Moyenne</option>
+            <option value="hard">Difficile</option>
+        </select>
+        <label for="type">Catégorie</label>
+        <select name="type" id="type">
+            <option value="">-- Choisir une catégorie --</option>
+            <option value="entrée">Entrée</option>
+            <option value="plat">Plat</option>
+            <option value="dessert">Dessert</option>
+        </select>
+        <label for="picture">Image</label>
+        <input type="file" name="picture" id="picture">
+        <button type="submit">Ajouter la recette</button>
+    </form>
+
+    <h2>Rechercher une recette</h2>
+    <form action="" id="searchForm">
+        <label for="title">Titre</label>
+        <input type="text" name="title" id="title">
+        <label for="ingredients">Ingrédient</label>
+        <input type="text" name="ingredients" id="ingredients">
+        <label for="type">Catégorie</label>
+        <input type="text" name="type" id="type">
+        <button>Rechercher</button>
+    </form>
+
+    <section id="searchResults"></section>
+
+    <section id="recipeDetails"></section>
+
+    <script src="./assets/scripts/script.js"></script>
+</body>
+
+</html>
